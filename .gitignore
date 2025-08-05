@@ -148,6 +148,9 @@ dist
 # 数据文件目录
 /data/
 
+# 数据备份目录
+.data-backup/
+
 # 临时文件
 *.tmp
 *.temp
