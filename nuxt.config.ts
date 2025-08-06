@@ -8,7 +8,7 @@ export default defineNuxtConfig({
       // 移动端禁止缩放
       viewport:
         "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no",
-      title: "信息收集",
+      title: "预审信息",
     },
   },
 });

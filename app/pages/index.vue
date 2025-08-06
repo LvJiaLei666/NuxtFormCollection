@@ -1,7 +1,7 @@
 <template>
   <div class="form-container">
     <!-- 顶部标题 -->
-    <van-nav-bar title="信息收集" />
+    <van-nav-bar title="预审信息" />
     
     <!-- 表单内容 -->
     <van-form @submit="onSubmit" @failed="onFailed">
@@ -71,7 +71,7 @@
         <van-field
           v-model="formData.providentFund"
           name="providentFund"
-          label="公积金缴纳数额"
+          label="公积金数额"
           placeholder="请输入每月缴纳金额（元）"
           type="number"
           :rules="[{ required: true, message: '请填写公积金缴纳数额' }]"

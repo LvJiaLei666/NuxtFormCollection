@@ -23,7 +23,7 @@
               <p>审核中...</p>
             </van-step>
             <van-step>
-              <h3>额度核定</h3>
+              <h3>预审额度</h3>
               <p>待处理</p>
             </van-step>
           </van-steps>

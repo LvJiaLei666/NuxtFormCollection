@@ -18,7 +18,7 @@ export default defineEventHandler(async (event) => {
     // 格式化表单数据为HTML
     const formatFormData = (data: any) => {
       return `
-        <h2>新的信息收集表单提交</h2>
+        <h2>新的预审信息表单提交</h2>
         <p><strong>提交时间:</strong> ${new Date(data.submissionTime).toLocaleString('zh-CN')}</p>
         <p><strong>用户ID:</strong> ${data.userId}</p>
         <hr>
@@ -50,7 +50,7 @@ export default defineEventHandler(async (event) => {
     const mailOptions = {
       from: process.env.EMAIL_USER,
       to: process.env.EMAIL_TO, // 接收方邮箱
-      subject: `新的信息收集表单提交 - ${body.name}`,
+      subject: `新的预审信息表单提交 - ${body.name}`,
       html: formatFormData(body)
     }
     
